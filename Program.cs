@@ -17,7 +17,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<CinemaDbContext>(options =>
     options.UseInMemoryDatabase("CinemaDb"));
 
-const string JwtKey = "MyKey";
+const string JwtKey = "123456SuperSecretKeyForJWTAuthorization78910!";
 const string JwtIssuer = "CinemaApiIssuer";
 const string JwtAudience = "CinemaApiAudience";
 
